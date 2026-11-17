@@ -25,7 +25,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html#juego">El juego</a></li>
         <li><a href="index.html#personajes">Personajes</a></li>
-        <li><a href="devlog.html">Devlog</a></li>
+        <li><a href="devlog.html">Diario</a></li>
         <li><a href="studio.html">Estudio</a></li>
         <li><a href="contact.html" class="active" aria-current="page">Contacto</a></li>
         <li class="nav-cta"><a class="btn btn-primary btn-small" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">Jugar ▶</a></li>
@@ -58,19 +58,20 @@
       </a>
     </div>
 
-    <form class="card reveal" style="max-width: 680px; margin: 0 auto;" action="mailto:info@pcpixelstudio.com" method="post" enctype="text/plain">
+    <form class="card reveal" style="max-width: 680px; margin: 0 auto;" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="66bae123-60f5-4be2-9213-58cccac1f867">
       <h3 style="margin-bottom: 1.2rem; color: var(--primary);">Envíanos un mensaje directo</h3>
       <div class="form-group" style="margin-bottom: 1.2rem;">
         <label for="nombre" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Tu nombre</label>
-        <input type="text" id="nombre" name="Nombre" placeholder="Ej. Alex" required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);">
+        <input type="text" id="nombre" name="name" placeholder="Ej. Alex" required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);">
       </div>
       <div class="form-group" style="margin-bottom: 1.2rem;">
         <label for="email" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Tu correo electrónico</label>
-        <input type="email" id="email" name="Email" placeholder="tu@correo.com" required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);">
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);">
       </div>
       <div class="form-group" style="margin-bottom: 1.5rem;">
-        <label for="mensaje" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Mensaje o feedback sobre el juego</label>
-        <textarea id="mensaje" name="Mensaje" rows="4" placeholder="Cuéntanos qué te ha parecido Entre Dos Mundos..." required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);"></textarea>
+        <label for="mensaje" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Mensaje u opinión sobre el juego</label>
+        <textarea id="mensaje" name="message" rows="4" placeholder="Cuéntanos qué te ha parecido Entre Dos Mundos..." required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);"></textarea>
       </div>
       <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar mensaje</button>
     </form>

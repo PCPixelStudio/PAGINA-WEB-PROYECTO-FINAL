@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Devlog · Entre Dos Mundos | PC Pixel Studio</title>
+  <title>Diario de desarrollo · Entre Dos Mundos | PC Pixel Studio</title>
   <meta name="description" content="Diario de desarrollo de Entre Dos Mundos: creación del primer capítulo, mapas de niveles, mecánicas y arte.">
   <meta name="theme-color" content="#0b0d17">
   <link rel="icon" href="favicons/favicon.ico" sizes="any">
@@ -25,7 +25,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html#juego">El juego</a></li>
         <li><a href="index.html#personajes">Personajes</a></li>
-        <li><a href="devlog.html" class="active" aria-current="page">Devlog</a></li>
+        <li><a href="devlog.html" class="active" aria-current="page">Diario</a></li>
         <li><a href="studio.html">Estudio</a></li>
         <li><a href="contact.html">Contacto</a></li>
         <li class="nav-cta"><a class="btn btn-primary btn-small" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">Jugar ▶</a></li>
@@ -35,8 +35,8 @@
 
   <main id="contenido" class="page">
     <div class="page-head">
-      <span class="eyebrow">Diario de desarrollo</span>
-      <h1>Devlog</h1>
+      <span class="eyebrow">Avances del proyecto</span>
+      <h1>Diario de desarrollo</h1>
       <p>Así avanza <em>Entre Dos Mundos</em>. Contamos lo que construimos cada semana, con capturas reales del proyecto en Unity 6.</p>
     </div>
 
@@ -44,29 +44,29 @@
       <!-- ENTRADA #05: 16 NOVIEMBRE 2026 -->
       <article class="card devlog-entry">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-          <span class="badge badge-gold">Entrada #05 · Primer Capítulo</span>
+          <span class="badge badge-gold">Entrada #05 · Primer capítulo</span>
           <time datetime="2026-11-16" style="color: var(--text-muted); font-size: 0.9rem; font-weight: 700;">16 de noviembre de 2026</time>
         </div>
         <div>
-          <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Del Prólogo al Capítulo 1: diseño completo de los dos primeros mapas</h3>
+          <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Del prólogo al capítulo 1: diseño completo de los dos primeros mapas</h3>
           <p style="margin-bottom: 0.8rem; color: var(--text-muted);">
-            Esta semana hemos cerrado la estructura completa del <strong>Prólogo (Nivel 0)</strong> y del <strong>Primer Capítulo (Nivel 1)</strong>[cite: 1]. Nuestro objetivo al diseñar el Capítulo 1 era dar un salto en verticalidad y exigir que el jugador combine de verdad el cambio entre <strong>Nil</strong> (en la superficie del bosque) y <strong>Volt</strong> (en las galerías subterráneas)[cite: 1].
+            Esta semana hemos completado el diseño del <strong>prólogo (nivel 0)</strong> y del <strong>primer capítulo (nivel 1)</strong>. El capítulo 1 aumenta la verticalidad de los escenarios y anima a combinar las acciones de <strong>Nil</strong>, en la superficie del bosque, y <strong>Volt</strong>, en las galerías subterráneas.
           </p>
           <p style="margin-bottom: 1.2rem; color: var(--text-muted);">
-            Empezamos bocetando la progresión de obstáculos sobre cuadrícula para medir exactamente los saltos, la distancia de las cuerdas y los puntos donde Volt necesita invertir la gravedad con sus botas magnéticas o recargar la batería de su linterna antes de quedar a oscuras[cite: 1].
+            Empezamos trazando en una cuadrícula la secuencia de obstáculos para calcular los saltos, la longitud de las cuerdas y los lugares donde Volt debe invertir la gravedad con sus botas magnéticas o recargar la linterna.
           </p>
 
           <div class="grid" style="margin-top: 1.5rem;">
             <figure>
-              <img src="MAPA_NIVEL0.png" alt="Diseño completo del mapa del Prólogo (Nivel 0)" loading="lazy" style="border-radius: 10px; border: 1px solid var(--border);">
+              <img src="MAPA_NIVEL0.png" alt="Diseño completo del mapa del prólogo (nivel 0)" loading="lazy" style="border-radius: 10px; border: 1px solid var(--border);">
               <figcaption style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem; text-align: center;">
-                <strong>Nivel 0 (Prólogo):</strong> Introducción a las mecánicas básicas[cite: 1].
+                <strong>Nivel 0 (prólogo):</strong> Introducción a las mecánicas básicas.
               </figcaption>
             </figure>
             <figure>
-              <img src="MAPA_NIVEL1.png" alt="Diseño completo del mapa del Capítulo 1 (Nivel 1)" loading="lazy" style="border-radius: 10px; border: 1px solid var(--border);">
+              <img src="MAPA_NIVEL1.png" alt="Diseño completo del mapa del capítulo 1 (nivel 1)" loading="lazy" style="border-radius: 10px; border: 1px solid var(--border);">
               <figcaption style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem; text-align: center;">
-                <strong>Nivel 1 (Capítulo 1):</strong> Puzles cooperativos y gravedad invertida[cite: 1].
+                <strong>Nivel 1 (capítulo 1):</strong> Puzles cooperativos y gravedad invertida.
               </figcaption>
             </figure>
           </div>
@@ -76,25 +76,25 @@
       <article class="card devlog-entry">
         <span class="badge" style="margin-bottom: 1rem;">Entrada #04</span>
         <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Mecánicas jugables: gravedad, cuerdas, agua y linterna</h3>
-        <p style="color: var(--text-muted);">Volt ya camina por el techo con sus botas magnéticas y su linterna gasta batería. Nil se cuelga de cuerdas, se balancea en péndulos y puede caer al agua. Añadimos vidas, checkpoints, HUD y efectos de sonido[cite: 1].</p>
+        <p style="color: var(--text-muted);">Volt ya camina por el techo con sus botas magnéticas y su linterna consume batería. Nil se agarra a cuerdas, se balancea en péndulos y puede caer al agua. También añadimos vidas, puntos de control, una interfaz de usuario y efectos de sonido.</p>
       </article>
 
       <article class="card devlog-entry">
         <span class="badge" style="margin-bottom: 1rem;">Entrada #03</span>
         <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Niveles generados por código</h3>
-        <p style="color: var(--text-muted);">Cada nivel se describe como un mapa de texto y Unity lo construye solo: suelo, plataformas, puntos de control, salida y diálogos. Así podemos diseñar y probar niveles mucho más rápido[cite: 1].</p>
+        <p style="color: var(--text-muted);">Cada nivel se describe mediante un mapa de texto que Unity convierte en suelos, plataformas, puntos de control, salidas y diálogos. Así podemos diseñar y probar niveles con más rapidez.</p>
       </article>
 
       <article class="card devlog-entry">
         <span class="badge" style="margin-bottom: 1rem;">Entrada #02</span>
         <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Diálogos entre Nil y Volt</h3>
-        <p style="color: var(--text-muted);">Escribimos el guion completo del prólogo y el primer capítulo, con un sistema de diálogos propio que muestra el nombre de quien habla y el texto letra a letra[cite: 1].</p>
+        <p style="color: var(--text-muted);">Escribimos el guion completo del prólogo y del primer capítulo. El sistema de diálogos muestra el nombre de cada personaje y presenta el texto letra a letra.</p>
       </article>
 
       <article class="card devlog-entry">
         <span class="badge" style="margin-bottom: 1rem;">Entrada #01</span>
-        <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Tileset de 32 px y paleta del juego</h3>
-        <p style="color: var(--text-muted);">Creamos el tileset del bosque y de las cuevas con la misma paleta de colores de nuestra presentación, para que todo el juego tenga una identidad propia[cite: 1].</p>
+        <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Teselas de 32 px y paleta del juego</h3>
+        <p style="color: var(--text-muted);">Creamos los conjuntos de teselas del bosque y de las cuevas con la paleta de colores del proyecto para dar al juego una identidad visual propia.</p>
       </article>
     </div>
 

@@ -252,7 +252,7 @@ main.page {
   overflow: hidden;
   background:
     linear-gradient(to bottom, rgba(11, 13, 23, 0.72), rgba(11, 13, 23, 0.94)),
-    url('img/hero.jpg') center/cover no-repeat,
+    url('img/entre_dos_mundos_image.png') center/cover no-repeat,
     radial-gradient(circle at center, #131726 0%, #0b0d17 100%);
   border-bottom: 1px solid var(--border);
 }
@@ -796,6 +796,21 @@ footer a:hover {
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+main.page-enter {
+  animation: page-enter 240ms ease-out both;
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main.page-enter {
+    animation: none;
+  }
 }
 
 @media (max-width: 900px) {
