@@ -5,17 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Entre Dos Mundos · Aventura de puzles y plataformas en pixel art | PC Pixel Studio</title>
   <meta name="description" content="Entre Dos Mundos: un explorador en el bosque, un robot en las cuevas y una sola tecla para cambiar entre los dos. Aventura 2D de puzles y plataformas en pixel art de PC Pixel Studio.">
-  <meta name="theme-color" content="#0b0d17">
+  <meta name="theme-color" content="#080b12">
   <meta property="og:title" content="Entre Dos Mundos · Dos héroes. Dos mundos. Una sola tecla.">
   <meta property="og:description" content="Aventura 2D de puzles y plataformas en pixel art. Lo que Nil hace en el bosque abre el camino a Volt en las cuevas.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="img/og-image.jpg">
+  <meta property="og:image" content="img/entre_dos_mundos_image.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicons/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
   <link rel="apple-touch-icon" href="favicons/apple-touch-icon.png">
-  <link rel="preload" href="BBH_Bogle/BBHBogle-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="BBH_Bogle,Quantico/Quantico/Quantico-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,10 +28,11 @@
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html#juego">El juego</a></li>
-        <li><a href="index.html#personajes">Personajes</a></li>
+        <li><a href="juego.html">El juego</a></li>
+        <li><a href="personajes.html">Personajes</a></li>
         <li><a href="devlog.html">Diario</a></li>
         <li><a href="studio.html">Estudio</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
         <li><a href="contact.html">Contacto</a></li>
         <li class="nav-cta"><a class="btn btn-primary btn-small" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">Jugar ▶</a></li>
       </ul>
@@ -44,21 +43,24 @@
 
     <!-- HERO -->
     <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-parallax" aria-hidden="true"></div>
       <canvas id="anomaly-canvas" aria-hidden="true"></canvas>
       <div class="hero-content">
-        <h1 id="hero-title" class="sr-only">Entre Dos Mundos</h1>
-        <img class="hero-logo" src="img/logo_videojuego.png" alt="Entre Dos Mundos" width="1100" height="471">
-        <p class="hero-tagline">Dos héroes. Dos mundos.<br><em>Una sola tecla.</em></p>
-        <p class="hero-subtitle">Un explorador en el bosque. Un robot perdido en las cuevas. Lo que hace uno abre el camino al otro. Cambia entre los dos al instante y devuelve la luz al valle.</p>
+        <p class="eyebrow hero-kicker">PC Pixel Studio presenta</p>
+        <img class="hero-logo" src="img/logo_videojuego.png" alt="" width="2688" height="1152">
+        <h1 id="hero-title" class="hero-tagline">Dos mundos.<br><em>Una tecla: Q.</em></h1>
+        <p class="hero-subtitle">Guía a Nil por la superficie y a Volt bajo tierra. Cada acción abre un camino para el otro en esta aventura de puzles y plataformas en pixel art.</p>
         <div class="hero-buttons">
-          <a href="https://pabloabaad25.itch.io/entre-dos-mundos" class="btn btn-primary" target="_blank" rel="noopener noreferrer">▶ Consíguelo en itch.io</a>
+          <a href="https://pabloabaad25.itch.io/entre-dos-mundos" class="btn btn-primary" target="_blank" rel="noopener noreferrer">▶ Jugar en itch.io</a>
+          <a href="juego.html" class="btn btn-outline">Descubrir el juego <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-tags" aria-label="Datos del juego">
           <span class="badge badge-gold">PC</span>
           <span class="badge">Puzles + plataformas</span>
-          <span class="badge">Pixel art</span>
-          <span class="badge">Sin violencia</span>
+          <span class="badge">Pixel art 2D</span>
+          <span class="badge">Unity 6 · C#</span>
         </div>
+        <span class="hero-coordinate" aria-hidden="true">42° N · GIRONA / BUILD 01</span>
       </div>
     </section>
 
@@ -74,7 +76,7 @@
           <p class="quote">«Si el río no deja de entrar en la cueva, Volt no llegará al generador. Y sin el generador, Nil nunca subirá a la cima.»</p>
         </div>
         <div class="reveal">
-          <img class="story-img" src="img/entre_dos_mundos_image.png" alt="Escena de Entre Dos Mundos" loading="lazy">
+          <img class="story-img" src="img/entre_dos_mundos_image.png" alt="Escena de Entre Dos Mundos" loading="lazy" width="1024" height="572">
         </div>
       </div>
     </section>
@@ -90,69 +92,33 @@
 
         <div class="worlds reveal" id="worlds">
           <article class="world world-bosque is-active" data-world="nil" aria-labelledby="w-nil">
-            <span class="badge world-label">Exterior</span>
-            <h3 id="w-nil">El bosque de Nil</h3>
-            <p>Cuerdas, péndulos y plataformas sobre el río. Salta, balancéate y usa el entorno para abrir camino.</p>
-            <ul><li class="badge">Cuerdas</li><li class="badge">Péndulos</li><li class="badge">Agua</li></ul>
+              <div class="world-art"><img src="img/sprites_personatge_nil.png" alt="" width="183" height="259" loading="lazy"></div>
+              <div class="world-copy">
+                <span class="badge world-label">01 / Superficie</span>
+                <h3 id="w-nil">El bosque de Nil</h3>
+                <p>Cuerdas, péndulos y plataformas sobre el río. Salta, balancéate y usa el entorno para abrir camino bajo tierra.</p>
+                <ul><li class="badge">Cuerdas</li><li class="badge">Péndulos</li><li class="badge">Agua</li></ul>
+                <button class="world-select" type="button" data-world-choice="nil" aria-pressed="true">Elegir a Nil <span aria-hidden="true">→</span></button>
+              </div>
           </article>
           <article class="world world-cuevas" data-world="volt" aria-labelledby="w-volt">
-            <span class="badge world-label">Subsuelo</span>
-            <h3 id="w-volt">Las cuevas de Volt</h3>
-            <p>Oscuridad total. Tu linterna es tu vida y gasta batería. Las botas magnéticas te dejan caminar por el techo.</p>
-            <ul><li class="badge">Linterna</li><li class="badge">Batería</li><li class="badge">Gravedad invertida</li></ul>
+              <div class="world-art"><img src="img/sprites_robot_volt.png" alt="" width="137" height="234" loading="lazy"></div>
+              <div class="world-copy">
+                <span class="badge world-label">02 / Subsuelo</span>
+                <h3 id="w-volt">Las cuevas de Volt</h3>
+                <p>Administra la batería de la linterna y usa las botas magnéticas para caminar por el techo de la estación.</p>
+                <ul><li class="badge">Linterna</li><li class="badge">Batería</li><li class="badge">Gravedad invertida</li></ul>
+                <button class="world-select" type="button" data-world-choice="volt" aria-pressed="false">Elegir a Volt <span aria-hidden="true">→</span></button>
+              </div>
           </article>
         </div>
 
-        <div class="world-switch">
-          <button class="btn btn-ember" id="world-toggle" type="button" aria-pressed="false">
-            <span class="key" aria-hidden="true">Q</span> Cambiar a Volt
-          </button>
-          <p aria-live="polite" id="world-status">Ahora controlas a <strong>Nil</strong></p>
-        </div>
+        <p class="world-switch" aria-live="polite" id="world-status"><span class="key" aria-hidden="true">Q</span> Mundo activo: <strong>Superficie · Nil</strong></p>
 
         <div class="links-grid">
           <div class="link-card reveal"><span class="icon" aria-hidden="true">🪵</span><p><strong>Nil tira un tronco al río</strong> y el agua deja de inundar la cueva de Volt.</p></div>
           <div class="link-card reveal"><span class="icon" aria-hidden="true">⚡</span><p><strong>Volt reactiva un generador</strong> y fuera se enciende el ascensor que Nil necesita.</p></div>
           <div class="link-card reveal"><span class="icon" aria-hidden="true">🔦</span><p><strong>La luz es un recurso:</strong> encuentra cargadores antes de que la batería llegue a cero.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PERSONAJES -->
-    <section class="section" id="personajes" aria-labelledby="chars-title">
-      <div class="section-inner">
-        <div class="section-head reveal">
-          <span class="eyebrow">Los protagonistas</span>
-          <h2 id="chars-title">Conoce a Nil y Volt</h2>
-          <p>Dos formas de moverse, dos maneras de pensar cada puzle.</p>
-        </div>
-        <div class="characters">
-          <article class="character character-nil reveal">
-            <img class="character-sprite" src="img/sprites_personatge_nil.png" alt="Sprite de Nil" width="183" height="259" loading="lazy">
-            <div>
-              <h3>Nil</h3>
-              <span class="role">Explorador de montaña</span>
-              <p>Curioso, valiente y un poco cabezota. Sigue las notas del cuaderno de su padre para descubrir qué apagó el valle.</p>
-              <ul class="abilities">
-                <li>Se agarra a cuerdas y se balancea en péndulos</li>
-                <li>Mueve cajas y troncos para cambiar el terreno</li>
-                <li>Nada, corre y salta por el bosque</li>
-              </ul>
-            </div>
-          </article>
-          <article class="character character-volt reveal">
-            <img class="character-sprite" src="img/sprites_robot_volt.png" alt="Sprite de Volt" width="137" height="234" loading="lazy">
-            <div>
-              <h3>Volt</h3>
-              <span class="role">Robot de mantenimiento</span>
-              <p>Pequeño, metódico y con la batería en las últimas. Conoce la estación mejor que nadie, aunque no recuerda por qué se apagó.</p>
-              <ul class="abilities">
-                <li>Invierte la gravedad con sus botas magnéticas</li>
-                <li>Ilumina las cuevas con su linterna</li>
-                <li>Activa palancas, generadores y maquinaria</li>
-              </ul>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -172,6 +138,21 @@
           <article class="card reveal"><span class="card-icon" aria-hidden="true">🎨</span><h3>Pixel art a mano</h3><p>Bosques al atardecer y cuevas industriales dibujados píxel a píxel.</p></article>
           <article class="card reveal"><span class="card-icon" aria-hidden="true">🕊️</span><h3>Reto sin violencia</h3><p>Difícil pero justo. Aquí el rival es el entorno, no los enemigos.</p></article>
         </div>
+      </div>
+    </section>
+
+    <section class="section studio-band" aria-labelledby="studio-title">
+      <div class="section-inner studio-panel reveal">
+        <div>
+          <span class="eyebrow">Hecho en Girona</span>
+          <h2 id="studio-title">Un estudio pequeño.<br><span>Dos mundos enormes.</span></h2>
+          <p>Somos PC Pixel Studio: un equipo indie que crea aventuras 2D con mecánicas cuidadas, pixel art y mundos conectados.</p>
+        </div>
+        <div class="studio-links">
+          <a class="studio-link" href="studio.html"><span>01</span><strong>Conoce el estudio</strong><span aria-hidden="true">↗</span></a>
+          <a class="studio-link" href="devlog.html"><span>02</span><strong>Sigue el desarrollo</strong><span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="studio-stamp" aria-hidden="true">PCPS<br>GIRONA</span>
       </div>
     </section>
 
@@ -203,20 +184,19 @@
           <p>Estudio indie de Girona. Hacemos juegos en pixel art con mucho cariño y algo de café.</p>
         </div>
         <div class="footer-col">
-          <h4>Síguenos</h4>
+          <h2>Síguenos</h2>
           <nav class="footer-icons" aria-label="Redes sociales">
-            <a href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><img src="iconos/icon-aviable-itchio.svg" alt=""></a>
-            <a href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="iconos/icon-instagram.png" alt=""></a>
-            <a href="https://github.com/CyrailJR11/Projecte-Intermodular-de-Desenvolupament-d-Aplicacions-Multiplataforma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="iconos/icon-github.png" alt=""></a>
-            <a href="https://store.steampowered.com" target="_blank" rel="noopener noreferrer" aria-label="Steam"><img src="iconos/icon-steam.png" alt=""></a>
+            <a href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><img src="iconos/icon-aviable-itchio.svg" alt="" width="740" height="228"></a>
+            <a href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="iconos/icon-instagram.png" alt="" width="48" height="48"></a>
+            <a href="https://github.com/CyrailJR11/Projecte-Intermodular-de-Desenvolupament-d-Aplicacions-Multiplataforma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="iconos/icon-github.png" alt="" width="48" height="48"></a>
           </nav>
         </div>
         <div class="footer-col">
-          <h4>Hecho con</h4>
+          <h2>Hecho con</h2>
           <div class="footer-icons">
-            <a href="https://unity.com" target="_blank" rel="noopener noreferrer" aria-label="Unity"><img src="iconos/icon-unity.png" alt=""></a>
-            <a href="https://visualstudio.microsoft.com" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><img src="iconos/icon-vstudio.png" alt=""></a>
-            <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer" aria-label="VS Code"><img src="iconos/icon-vscode.png" alt=""></a>
+            <a href="https://unity.com" target="_blank" rel="noopener noreferrer" aria-label="Unity"><img src="iconos/icon-unity.png" alt="" width="50" height="50"></a>
+            <a href="https://visualstudio.microsoft.com" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><img src="iconos/icon-vstudio.png" alt="" width="48" height="48"></a>
+            <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer" aria-label="VS Code"><img src="iconos/icon-vscode.png" alt="" width="48" height="48"></a>
           </div>
         </div>
       </div>
@@ -230,7 +210,7 @@
   <!-- VISOR DE CAPTURAS -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Captura ampliada">
     <button class="lightbox-close" type="button" aria-label="Cerrar">✕</button>
-    <img src="" alt="">
+    <img src="" alt="" width="1" height="1">
     <p></p>
   </div>
 

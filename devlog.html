@@ -23,10 +23,11 @@
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html#juego">El juego</a></li>
-        <li><a href="index.html#personajes">Personajes</a></li>
+        <li><a href="juego.html">El juego</a></li>
+        <li><a href="personajes.html">Personajes</a></li>
         <li><a href="devlog.html" class="active" aria-current="page">Diario</a></li>
         <li><a href="studio.html">Estudio</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
         <li><a href="contact.html">Contacto</a></li>
         <li class="nav-cta"><a class="btn btn-primary btn-small" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">Jugar ▶</a></li>
       </ul>
@@ -40,32 +41,33 @@
       <p>Así avanza <em>Entre Dos Mundos</em>. Contamos lo que construimos cada semana, con capturas reales del proyecto en Unity 6.</p>
     </div>
 
-    <div class="devlog-list" style="display: flex; flex-direction: column; gap: 2rem;">
+    <h2 class="sr-only">Entradas del diario</h2>
+    <div class="devlog-list">
       <!-- ENTRADA #05: 16 NOVIEMBRE 2026 -->
       <article class="card devlog-entry">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+        <div class="devlog-meta">
           <span class="badge badge-gold">Entrada #05 · Primer capítulo</span>
-          <time datetime="2026-11-16" style="color: var(--text-muted); font-size: 0.9rem; font-weight: 700;">16 de noviembre de 2026</time>
+          <time datetime="2026-11-16">16 de noviembre de 2026</time>
         </div>
         <div>
-          <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Del prólogo al capítulo 1: diseño completo de los dos primeros mapas</h3>
-          <p style="margin-bottom: 0.8rem; color: var(--text-muted);">
+          <h3>Del prólogo al capítulo 1: diseño completo de los dos primeros mapas</h3>
+          <p>
             Esta semana hemos completado el diseño del <strong>prólogo (nivel 0)</strong> y del <strong>primer capítulo (nivel 1)</strong>. El capítulo 1 aumenta la verticalidad de los escenarios y anima a combinar las acciones de <strong>Nil</strong>, en la superficie del bosque, y <strong>Volt</strong>, en las galerías subterráneas.
           </p>
-          <p style="margin-bottom: 1.2rem; color: var(--text-muted);">
+          <p>
             Empezamos trazando en una cuadrícula la secuencia de obstáculos para calcular los saltos, la longitud de las cuerdas y los lugares donde Volt debe invertir la gravedad con sus botas magnéticas o recargar la linterna.
           </p>
 
-          <div class="grid" style="margin-top: 1.5rem;">
+          <div class="grid devlog-gallery">
             <figure>
-              <img src="MAPA_NIVEL0.png" alt="Diseño completo del mapa del prólogo (nivel 0)" loading="lazy" style="border-radius: 10px; border: 1px solid var(--border);">
-              <figcaption style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem; text-align: center;">
+              <img src="MAPA_NIVEL0.png" alt="Diseño completo del mapa del prólogo (nivel 0)" loading="lazy" width="1600" height="640">
+              <figcaption>
                 <strong>Nivel 0 (prólogo):</strong> Introducción a las mecánicas básicas.
               </figcaption>
             </figure>
             <figure>
-              <img src="MAPA_NIVEL1.png" alt="Diseño completo del mapa del capítulo 1 (nivel 1)" loading="lazy" style="border-radius: 10px; border: 1px solid var(--border);">
-              <figcaption style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem; text-align: center;">
+              <img src="MAPA_NIVEL1.png" alt="Diseño completo del mapa del capítulo 1 (nivel 1)" loading="lazy" width="1600" height="549">
+              <figcaption>
                 <strong>Nivel 1 (capítulo 1):</strong> Puzles cooperativos y gravedad invertida.
               </figcaption>
             </figure>
@@ -74,31 +76,31 @@
       </article>
 
       <article class="card devlog-entry">
-        <span class="badge" style="margin-bottom: 1rem;">Entrada #04</span>
-        <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Mecánicas jugables: gravedad, cuerdas, agua y linterna</h3>
-        <p style="color: var(--text-muted);">Volt ya camina por el techo con sus botas magnéticas y su linterna consume batería. Nil se agarra a cuerdas, se balancea en péndulos y puede caer al agua. También añadimos vidas, puntos de control, una interfaz de usuario y efectos de sonido.</p>
+        <span class="badge">Entrada #04</span>
+        <h3>Mecánicas jugables: gravedad, cuerdas, agua y linterna</h3>
+        <p>Volt ya camina por el techo con sus botas magnéticas y su linterna consume batería. Nil se agarra a cuerdas, se balancea en péndulos y puede caer al agua. También añadimos vidas, puntos de control, una interfaz de usuario y efectos de sonido.</p>
       </article>
 
       <article class="card devlog-entry">
-        <span class="badge" style="margin-bottom: 1rem;">Entrada #03</span>
-        <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Niveles generados por código</h3>
-        <p style="color: var(--text-muted);">Cada nivel se describe mediante un mapa de texto que Unity convierte en suelos, plataformas, puntos de control, salidas y diálogos. Así podemos diseñar y probar niveles con más rapidez.</p>
+        <span class="badge">Entrada #03</span>
+        <h3>Niveles generados por código</h3>
+        <p>Cada nivel se describe mediante un mapa de texto que Unity convierte en suelos, plataformas, puntos de control, salidas y diálogos. Así podemos diseñar y probar niveles con más rapidez.</p>
       </article>
 
       <article class="card devlog-entry">
-        <span class="badge" style="margin-bottom: 1rem;">Entrada #02</span>
-        <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Diálogos entre Nil y Volt</h3>
-        <p style="color: var(--text-muted);">Escribimos el guion completo del prólogo y del primer capítulo. El sistema de diálogos muestra el nombre de cada personaje y presenta el texto letra a letra.</p>
+        <span class="badge">Entrada #02</span>
+        <h3>Diálogos entre Nil y Volt</h3>
+        <p>Escribimos el guion completo del prólogo y del primer capítulo. El sistema de diálogos muestra el nombre de cada personaje y presenta el texto letra a letra.</p>
       </article>
 
       <article class="card devlog-entry">
-        <span class="badge" style="margin-bottom: 1rem;">Entrada #01</span>
-        <h3 style="margin-bottom: 0.8rem; color: var(--primary);">Teselas de 32 px y paleta del juego</h3>
-        <p style="color: var(--text-muted);">Creamos los conjuntos de teselas del bosque y de las cuevas con la paleta de colores del proyecto para dar al juego una identidad visual propia.</p>
+        <span class="badge">Entrada #01</span>
+        <h3>Teselas de 32 px y paleta del juego</h3>
+        <p>Creamos los conjuntos de teselas del bosque y de las cuevas con la paleta de colores del proyecto para dar al juego una identidad visual propia.</p>
       </article>
     </div>
 
-    <div class="cta-buttons" style="margin-top: 3rem;">
+    <div class="cta-buttons devlog-actions">
       <a class="btn btn-ember" href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer">Más avances en Instagram</a>
       <a class="btn btn-primary" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">▶ Jugar en itch.io</a>
     </div>
@@ -113,19 +115,19 @@
           <p>Estudio indie de Girona. Hacemos juegos en pixel art con mucho cariño y algo de café.</p>
         </div>
         <div class="footer-col">
-          <h4>Síguenos</h4>
+          <h2>Síguenos</h2>
           <nav class="footer-icons" aria-label="Redes sociales">
-            <a href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><img src="iconos/icon-aviable-itchio.svg" alt=""></a>
-            <a href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="iconos/icon-instagram.png" alt=""></a>
-            <a href="https://github.com/CyrailJR11/Projecte-Intermodular-de-Desenvolupament-d-Aplicacions-Multiplataforma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="iconos/icon-github.png" alt=""></a>
+            <a href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><img src="iconos/icon-aviable-itchio.svg" alt="" width="740" height="228"></a>
+            <a href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="iconos/icon-instagram.png" alt="" width="48" height="48"></a>
+            <a href="https://github.com/CyrailJR11/Projecte-Intermodular-de-Desenvolupament-d-Aplicacions-Multiplataforma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="iconos/icon-github.png" alt="" width="48" height="48"></a>
           </nav>
         </div>
         <div class="footer-col">
-          <h4>Hecho con</h4>
+          <h2>Hecho con</h2>
           <div class="footer-icons">
-            <a href="https://unity.com" target="_blank" rel="noopener noreferrer" aria-label="Unity"><img src="iconos/icon-unity.png" alt=""></a>
-            <a href="https://visualstudio.microsoft.com" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><img src="iconos/icon-vstudio.png" alt=""></a>
-            <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer" aria-label="VS Code"><img src="iconos/icon-vscode.png" alt=""></a>
+            <a href="https://unity.com" target="_blank" rel="noopener noreferrer" aria-label="Unity"><img src="iconos/icon-unity.png" alt="" width="50" height="50"></a>
+            <a href="https://visualstudio.microsoft.com" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><img src="iconos/icon-vstudio.png" alt="" width="48" height="48"></a>
+            <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer" aria-label="VS Code"><img src="iconos/icon-vscode.png" alt="" width="48" height="48"></a>
           </div>
         </div>
       </div>

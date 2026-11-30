@@ -23,10 +23,11 @@
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html#juego">El juego</a></li>
-        <li><a href="index.html#personajes">Personajes</a></li>
+        <li><a href="juego.html">El juego</a></li>
+        <li><a href="personajes.html">Personajes</a></li>
         <li><a href="devlog.html">Diario</a></li>
         <li><a href="studio.html">Estudio</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
         <li><a href="contact.html" class="active" aria-current="page">Contacto</a></li>
         <li class="nav-cta"><a class="btn btn-primary btn-small" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">Jugar ▶</a></li>
       </ul>
@@ -40,44 +41,45 @@
       <p>¿Has jugado a <em>Entre Dos Mundos</em>, tienes una idea o quieres colaborar con nosotros? Escríbenos por donde prefieras.</p>
     </div>
 
-    <div class="contact-grid grid" style="margin-bottom: 3rem;">
-      <a class="card contact-card reveal" href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+  <h2 class="sr-only">Canales de contacto</h2>
+    <div class="contact-grid grid">
+      <a class="card contact-card reveal" href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer">
         <span class="card-icon" aria-hidden="true">📸</span>
         <h3>Instagram</h3>
         <p>@pcpixelstudio_oficial</p>
       </a>
-      <a class="card contact-card reveal" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+      <a class="card contact-card reveal" href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer">
         <span class="card-icon" aria-hidden="true">🎮</span>
         <h3>itch.io</h3>
         <p>pabloabaad25.itch.io/entre-dos-mundos</p>
       </a>
-      <a class="card contact-card reveal" href="mailto:info@pcpixelstudio.com" style="text-decoration: none;">
+      <a class="card contact-card reveal" href="mailto:info@pcpixelstudio.com">
         <span class="card-icon" aria-hidden="true">✉️</span>
         <h3>Email</h3>
         <p>info@pcpixelstudio.com</p>
       </a>
     </div>
 
-    <form class="card reveal" style="max-width: 680px; margin: 0 auto;" action="https://api.web3forms.com/submit" method="POST">
+    <form class="card reveal contact-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="66bae123-60f5-4be2-9213-58cccac1f867">
-      <h3 style="margin-bottom: 1.2rem; color: var(--primary);">Envíanos un mensaje directo</h3>
-      <div class="form-group" style="margin-bottom: 1.2rem;">
-        <label for="nombre" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Tu nombre</label>
-        <input type="text" id="nombre" name="name" placeholder="Ej. Alex" required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);">
+      <h3>Envíanos un mensaje directo</h3>
+      <div class="form-group">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" name="name" placeholder="Ej. Alex" required>
       </div>
-      <div class="form-group" style="margin-bottom: 1.2rem;">
-        <label for="email" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Tu correo electrónico</label>
-        <input type="email" id="email" name="email" placeholder="tu@correo.com" required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);">
+      <div class="form-group">
+        <label for="email">Tu correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
       </div>
-      <div class="form-group" style="margin-bottom: 1.5rem;">
-        <label for="mensaje" style="display: block; margin-bottom: 0.4rem; font-weight: 700;">Mensaje u opinión sobre el juego</label>
-        <textarea id="mensaje" name="message" rows="4" placeholder="Cuéntanos qué te ha parecido Entre Dos Mundos..." required style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main);"></textarea>
+      <div class="form-group">
+        <label for="mensaje">Mensaje u opinión sobre el juego</label>
+        <textarea id="mensaje" name="message" rows="4" placeholder="Cuéntanos qué te ha parecido Entre Dos Mundos..." required></textarea>
       </div>
-      <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar mensaje</button>
+      <button type="submit" class="btn btn-primary">Enviar mensaje</button>
     </form>
 
-    <p style="margin-top: 2.5rem; text-align: center; color: var(--text-muted);" class="reveal">
-      Estamos en el barrio de Sant Narcís, Girona. <a href="studio.html" style="color: var(--primary);">Conoce el estudio</a>.
+    <p class="contact-location reveal">
+      Estamos en el barrio de Sant Narcís, Girona. <a class="contact-inline-link" href="studio.html">Conoce el estudio</a>.
     </p>
   </main>
 
@@ -90,19 +92,19 @@
           <p>Estudio indie de Girona. Hacemos juegos en pixel art con mucho cariño y algo de café.</p>
         </div>
         <div class="footer-col">
-          <h4>Síguenos</h4>
+          <h2>Síguenos</h2>
           <nav class="footer-icons" aria-label="Redes sociales">
-            <a href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><img src="iconos/icon-aviable-itchio.svg" alt=""></a>
-            <a href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="iconos/icon-instagram.png" alt=""></a>
-            <a href="https://github.com/CyrailJR11/Projecte-Intermodular-de-Desenvolupament-d-Aplicacions-Multiplataforma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="iconos/icon-github.png" alt=""></a>
+            <a href="https://pabloabaad25.itch.io/entre-dos-mundos" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><img src="iconos/icon-aviable-itchio.svg" alt="" width="740" height="228"></a>
+            <a href="https://www.instagram.com/pcpixelstudio_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="iconos/icon-instagram.png" alt="" width="48" height="48"></a>
+            <a href="https://github.com/CyrailJR11/Projecte-Intermodular-de-Desenvolupament-d-Aplicacions-Multiplataforma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="iconos/icon-github.png" alt="" width="48" height="48"></a>
           </nav>
         </div>
         <div class="footer-col">
-          <h4>Hecho con</h4>
+          <h2>Hecho con</h2>
           <div class="footer-icons">
-            <a href="https://unity.com" target="_blank" rel="noopener noreferrer" aria-label="Unity"><img src="iconos/icon-unity.png" alt=""></a>
-            <a href="https://visualstudio.microsoft.com" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><img src="iconos/icon-vstudio.png" alt=""></a>
-            <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer" aria-label="VS Code"><img src="iconos/icon-vscode.png" alt=""></a>
+            <a href="https://unity.com" target="_blank" rel="noopener noreferrer" aria-label="Unity"><img src="iconos/icon-unity.png" alt="" width="50" height="50"></a>
+            <a href="https://visualstudio.microsoft.com" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><img src="iconos/icon-vstudio.png" alt="" width="48" height="48"></a>
+            <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer" aria-label="VS Code"><img src="iconos/icon-vscode.png" alt="" width="48" height="48"></a>
           </div>
         </div>
       </div>
